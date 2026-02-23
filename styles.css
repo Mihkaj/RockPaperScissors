@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap');
+
+body {
+    height: 100vh;
+    background: 
+        linear-gradient(45deg, rgb(32, 32, 32), transparent), 
+        repeating-linear-gradient(45deg, rgb(166, 164, 167) 0%);
+    font-family: Bungee;
+    font-style: normal;
+    font-optical-sizing: auto;
+    
+
+} 
+
+.title {
+    text-shadow: 20px;
+    display: flex;
+    justify-content: center;
+    height: 100px;
+    padding: 50px;
+    text-decoration: overline;
+    text-shadow: 80px;
+    
+    
+}
+
+p {
+    display: flex;
+    justify-content: center;
+    color: white;
+    margin: 0%;
+    font-size: 23px;
+    
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-around;
+    padding: 5rem;
+    margin: 0%;
+    
+}
+
+.rock {
+    background-image: url(the-rock.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 0 10px 0 rgba(0,0,0,1.0);
+    width: 120px;
+    height: 120px;
+    
+}
+.rock:hover {
+    transform: scale(1.08);
+    transition: transform 0.2s ease;
+}
+
+.paper {
+    background-image: url(paper.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 0 10px 0 rgba(0,0,0,1.0);
+    width: 120px;
+    height: 120px;
+}
+.paper:hover {
+    transform: scale(1.08);
+    transition: transform 0.2s ease;
+}
+
+.scissors {
+    background-image: url(scissors.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 0 10px 0 rgba(0,0,0,1.0);
+    width: 120px;
+    height: 120px;
+}
+.scissors:hover {
+    transform: scale(1.08);
+    transition: transform 0.2s ease;
+}
+
+.bot-choise {
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+img {
+    border-radius: 15px;
+    width: 140px;
+    height: 140px;
+}
